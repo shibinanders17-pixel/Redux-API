@@ -1,3 +1,5 @@
+// for get the API data in redux
+
 import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
 
 export const fetchUsers = createAsyncThunk(
